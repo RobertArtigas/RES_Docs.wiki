@@ -14,21 +14,21 @@ The description and reasons for the choices will be generally explained. You mig
 
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/_main/20200927_P0104_app_list.PNG)
 
-* [resData](Data) <9>Data Definitions
-* [resUtil]() Support Utilities
-* [resSelect](Selections) Selection
-* [resDescr]() Descriptions
-* [resDocs]() Documents
-* [resImages]() Images
-* [resReport]() Reports
-* [resInit](International) Internationalization
-* [resParty]() Individuals, Entities, Corporations, Organizations
-* [resTest]() Testing
-* [resComvert]() Conversions
-* [resSec]() Security [???]
-* [resSkel]() Skeletons [???]
-* [resMenu]() Navigation
-* [RES]() Main Testing Strap
+* [resData](Data): Data Definitions
+* [resUtil](): Support Utilities
+* [resSelect](Selections): Selections
+* [resDescr](): Descriptions
+* [resDocs](): Documents
+* [resImages](): Images
+* [resReport](): Reports
+* [resInit](International): Internationalization
+* [resParty](): Entities, Individuals, Corporations, Organizations
+* [resTest](): Testing
+* [resComvert](): Conversions
+* [resSec](): Security [???]
+* [resSkel](): Skeletons [???]
+* [resMenu](): Navigation
+* [RES](): Main Testing Strap
 
 
 [Code](https://github.com/RobertArtigas/RES_Docs) 
