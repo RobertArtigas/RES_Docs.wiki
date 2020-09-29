@@ -24,7 +24,7 @@ The description and reasons for the choices will be generally explained. You mig
 * [resInit](International): Internationalization
 * [resParty](): Entities, Individuals, Corporations, Organizations
 * [resTest](): Testing
-* [resComvert](): Conversions
+* [resConvert](): Conversions
 * [resSec](): Security [???]
 * [resSkel](): Skeletons [???]
 * [resMenu](): Navigation
