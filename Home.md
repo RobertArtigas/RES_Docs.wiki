@@ -2,9 +2,15 @@
 
 RESults is a basic development structure in a development language useful for organizing multi-application client-server and web applications. It is one choice on how to organize applications in clarion or any computer language. There are a number of choices. The ultimate criteria is, 1) does it work for the business, 2) can someone new to the system understand the business structure, 3) can you maintain, enhance, test, and audit your system easily, and 4) does the system reflect your business processes.
 
-Depending on the size and purpose of your enterprise system, it can be a single application, multi-application collection, distributed application collection, or micro-service application across multiple servers.  
+Depending on the size and purpose of your enterprise system, it can be a single application, multi-application collection, distributed application collection, or micro-service application across multiple servers. 
+
+The choice between efficiencies of scale and efficiencies of speed will have to be looked at depending on your business.
+  
+RESults is sitting somewhere in the distributed multi-application area (2020-09-28). Contains one or more servers and distributed locations. We are choosing to evolve and document as we go.
 
 ## Overview
+
+The description and reasons for the choices will be generally explained. You might not agree and can choose differently. Hopefully, you can make your choices with some understanding.
 
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/_main/20200927_P0104_app_list.PNG)
 
