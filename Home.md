@@ -21,7 +21,7 @@ The description and reasons for the choices will be generally explained. You mig
 * [resDocs](): Documents
 * [resImages](): Images
 * [resReport](): Reports
-* [resInit](International): Internationalization
+* [resIntl](International): Internationalization
 * [resParty](): Entities, Individuals, Corporations, Organizations
 * [resTest](): Testing
 * [resConvert](): Conversions
