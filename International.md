@@ -4,18 +4,18 @@ RESsults in **NOT** fully internationalized. The table structures will contain a
 
 
 
-![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Location/L00101.png)
-![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Location/L00102.png)
+![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/L00101.png)
+![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/L00102.png)
 
 
 
-![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Location/C10101.png)
-![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Location/C10102.png)
+![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/C10101.png)
+![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/C10102.png)
 
 
 
-![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Location/C03101.png)
-![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Location/C03102.png)
+![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/C03101.png)
+![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/C03102.png)
 
 
 
