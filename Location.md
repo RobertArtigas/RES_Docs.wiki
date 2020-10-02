@@ -1,0 +1,25 @@
+# Location (Political Boundaries)
+
+The basic political boundaries for most countries are two administrative divisions. However, this can vary from no administrative divisions to up to six administrative divisions. And there are variations where the parent administrative division may or may not have a child administrative division. They are after all political boundaries subject to the choices of the political body.
+
+The screens below show the basic framework for political boundaries worldwide. The data is sparse (2020-10-02) since this has just been started.
+
+
+![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Location/P20201.png)
+![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Location/P20202.png)
+
+![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Location/C05501.png)
+![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Location/C05502.png)
+
+![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Location/C10001.png)
+![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Location/C10002.png)
+
+![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Location/C03101.png)
+![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Location/C03102.png)
+
+![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Location/S04101.png)
+![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Location/S04102.png)
+
+![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Location/C03201.png)
+![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Location/C03202.png)
+
