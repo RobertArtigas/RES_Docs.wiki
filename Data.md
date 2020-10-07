@@ -13,5 +13,3 @@ Normally this is your biggest application DLL since it contains most of your str
 [Wiki](https://github.com/RobertArtigas/RES_Docs/wiki) 
 [Main](https://github.com/RobertArtigas) 
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
-
-
