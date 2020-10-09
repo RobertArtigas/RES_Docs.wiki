@@ -23,3 +23,10 @@ The screens below show the basic framework for political boundaries worldwide. T
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Location/C03201.png)
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Location/C03202.png)
 
+
+[Code](https://github.com/RobertArtigas/RES_Docs) 
+[Wiki](https://github.com/RobertArtigas/RES_Docs/wiki) 
+[Main](https://github.com/RobertArtigas) 
+[Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+
