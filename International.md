@@ -19,6 +19,21 @@ RESsults in **NOT** fully internationalized. The table structures will contain a
 
 
 
+![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/M10001.png)
+![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/M10002.png)
+
+
+
+![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/T02301.png)
+![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/T02302.png)
+
+
+
+![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/C10201.png)
+![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/C10202.png)
+
+
+
 [Code](https://github.com/RobertArtigas/RES_Docs) 
 [Wiki](https://github.com/RobertArtigas/RES_Docs/wiki) 
 [Main](https://github.com/RobertArtigas) 
