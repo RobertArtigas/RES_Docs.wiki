@@ -1,6 +1,6 @@
 # International
 
-RESsults in **NOT** fully internationalized. The table structures will contain all the necessary field items to do the proposed internationalization. Items like language, currency, country, location and measurement define those international components and exist in the tables when it is appropriate. There are some components defined and tested that are available for selection, and they are used as needed. This area shows the possibilities available for defining and expanding the application system across multiple geographic locations.
+RESsults is **NOT** fully internationalized. The table structures will contain all the necessary field items to do the proposed internationalization. Items like language, currency, country, location and measurement define those international components and exist in the tables when it is appropriate. There are some components defined and tested that are available for selection, and they are used as needed. This area shows the possibilities available for defining and expanding the application system across multiple geographic locations.
 
 
 
