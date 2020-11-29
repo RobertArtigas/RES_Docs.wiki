@@ -7,21 +7,27 @@ The screens below show the basic framework for political boundaries worldwide. T
 
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Location/P20201.png)
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Location/P20202.png)
+![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Location/P20202_SPA.png)
 
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Location/C05501.png)
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Location/C05502.png)
+![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Location/C05502_SPA.png)
 
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Location/C10001.png)
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Location/C10002.png)
+![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Location/C10002_SPA.png)
 
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Location/C03101.png)
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Location/C03102.png)
+![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Location/C03102_SPA.png)
 
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Location/S04101.png)
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Location/S04102.png)
+![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Location/S04102_SPA.png)
 
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Location/C03201.png)
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Location/C03202.png)
+![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Location/C03202_SPA.png)
 
 
 [Code](https://github.com/RobertArtigas/RES_Docs) 
