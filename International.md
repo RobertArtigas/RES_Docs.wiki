@@ -6,31 +6,37 @@ RESsults is **NOT** fully internationalized. The table structures will contain a
 
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/L00101.png)
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/L00102.png)
+![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/L00102_SPA.png)
 
 
 
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/C10101.png)
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/C10102.png)
+![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/C10102_SPA.png)
 
 
 
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/C03101.png)
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/C03102.png)
+![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/C03102_SPA.png)
 
 
 
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/M10001.png)
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/M10002.png)
+![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/M10002_SPA.png)
 
 
 
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/T02301.png)
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/T02302.png)
+![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/T02302_SPA.png)
 
 
 
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/C10201.png)
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/C10202.png)
+![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/C10202_SPA.png)
 
 
 
