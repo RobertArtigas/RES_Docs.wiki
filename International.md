@@ -33,7 +33,7 @@ RESsults is **NOT** fully internationalized. The table structures will contain a
 
 
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/U00401.png)
-![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/U010402.png)
+![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/U00402.png)
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/U00402_SPA.png)
 
 
