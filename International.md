@@ -27,6 +27,15 @@ RESsults is **NOT** fully internationalized. The table structures will contain a
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/M10002_SPA.png)
 
 
+![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/M10401.png)
+![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/M10402.png)
+![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/M10402_SPA.png)
+
+
+![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/U00401.png)
+![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/U010402.png)
+![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/U00402_SPA.png)
+
 
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/T02301.png)
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/T02302.png)
