@@ -1,4 +1,4 @@
-# System Defaults
+# System and User Defaults
 
 
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Defaults/S10001.png)
