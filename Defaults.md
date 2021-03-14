@@ -1,6 +1,6 @@
 # System and User Defaults
 
-Defaults for the user are set up when the user logs in. They are based on the location where they normally work.
+Defaults for the user are set up when the user logs in. They are based on the location where they normally work. Normally this is a local server.
 
 System defaults are based on the server associated with a regional location or countries.
 
