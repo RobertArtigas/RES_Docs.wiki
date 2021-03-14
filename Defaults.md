@@ -1,5 +1,12 @@
 # System and User Defaults
 
+Defaults for the user are set up when the user logs in. They are based on the location where they normally work.
+
+System defaults are based on the server associated with a regional location or countries.
+
+Worldwide servers contain all the replicated data associated with all the regional locations or countries.
+
+This is very much a part of the system that is a WORK-IN-PROCESS. This area needs to be generalized to be more flexible. This is just the first iteration to get some concepts worked out. 
 
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Defaults/S10001.png)
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Defaults/S10002_1.png)
