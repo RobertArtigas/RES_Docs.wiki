@@ -2,7 +2,7 @@
 
 RESsults is **NOT** fully internationalized. The table structures will contain all the necessary field items to do the proposed internationalization. Items like language, currency, country, location and measurement define those international components and exist in the tables when it is appropriate. There are some components defined and tested that are available for selection, and they are used as needed. This area shows the possibilities available for defining and expanding the application system across multiple geographic locations.
 
-
+The setting up of the **Internationalization** data has to be done by individuals that know how the system works. This restriction in useful since the data flows up from the local to the worldwide level. Users are only allowed to select the internaional data they need at the time they are creating new data. 
 
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/L00101.png)
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/L00102.png)
