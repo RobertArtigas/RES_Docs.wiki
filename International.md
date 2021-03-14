@@ -4,6 +4,8 @@ RESsults is **NOT** fully internationalized. The table structures will contain a
 
 The setting up of the **Internationalization data** should be done by individuals that know how the system works and how the whole set of international data relates. Training has to happen. This restriction in necessary since the data flows up from the local to the worldwide level. Users are only allowed to select the international data they need at the time they are creating new data. 
 
+As a process goes, the idea is to set up the basic international data for a country at a time.
+
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/L00101.png)
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/L00102.png)
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/L00102_SPA.png)
