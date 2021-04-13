@@ -1,8 +1,10 @@
 # Data Internationalization
 
-RESsults is **NOT** fully program internationalized. The table structures will contain all the necessary field items to do the proposed data internationalization. Items like language, currency, country, location and measurement define those international components and exist in the tables when it is appropriate. There are some components defined and tested that are available for selection, and they are used as needed. This area shows the possibilities available for defining and expanding the application system across multiple geographic locations.
+RESsults is **NOT** fully Program Internationalized. To be fully **Program Internationalized**, the screens, error messages, reports, colors, and all text has to be translatable across different languages. That includes cultural components, such numbers, phrases, and colloquialisms.         
 
-The setting up of the **Internationalization data** should be done by individuals that know how the system works and how the whole set of international data relates. Training has to happen. This restriction in necessary since the data flows up from the local to the worldwide level. Users are only allowed to select the international data they need at the time they are creating new data. 
+The table structures will contain all the necessary field items to do the proposed data internationalization. Items like language, currency, country, location and measurement define those international components and exist in the tables when it is appropriate. There are some components defined and tested that are available for selection, and they are used as needed. This area shows the possibilities available for defining and expanding the application system across multiple geographic locations.
+
+The setting up of the **Data Internationalization** should be done by individuals that know how the system works and how the whole set of international data relates. Understanding has to happen. This restriction in necessary since the data flows up from the local to the worldwide level. Users are only allowed to select the international data they need at the time they are creating new data. 
 
 As a process goes, the idea is to set up the basic international data for a country at a time.
 
