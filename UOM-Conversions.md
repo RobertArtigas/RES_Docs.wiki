@@ -9,7 +9,7 @@
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Conversion/U00502_TEMPERATURE.png)
 
 
-## Testing
+## Testing Conversions
 
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Conversion/U00502_TEST.png)
 
