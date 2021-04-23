@@ -8,6 +8,12 @@ The choice between efficiencies of scale and efficiencies of speed will have to 
   
 RESults is sitting somewhere in the distributed multi-application area (2020-09-28). Contains one or more servers and distributed locations. We are choosing to evolve and document as we go.
 
+## Webinars
+
+ClarionLive: 608 : APR 23,2021 (Part 1) : https://www.youtube.com/watch?v=oOqk9I4n00Y
+
+
+
 ## Overview
 
 The description and reasons for the choices will be generally explained. You might not agree and can choose differently. Hopefully, you can make your choices with some understanding.
