@@ -11,7 +11,7 @@ RESults is sitting somewhere in the distributed multi-application area (2020-09-
 ## Webinars
 
 ClarionLive: 608 : APR 23, 2021 (Part 1) : https://www.youtube.com/watch?v=oOqk9I4n00Y<br/>
-Clarioneros: 186 : 2021-04-24 : https://clarionlive.com/clarioneros.htm (**OneDrive** link)
+Clarioneros: 186 : 2021-04-24 (Part 1) : https://clarionlive.com/clarioneros.htm (**OneDrive** link)
 
 
 
