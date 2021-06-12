@@ -15,6 +15,11 @@ Clarioneros: 186 : 2021-04-24 (Part 1) : https://clarionlive.com/clarioneros.htm
 ClarionLive: 609 : APR 30, 2021 (Part 2) : https://www.youtube.com/watch?v=tioPTknj0qg<br/>
 Clarioneros: 192 : 2021-06-12 (Part 2) : https://clarionlive.com/clarioneros.htm (**OneDrive** link)
 
+[Code](https://github.com/RobertArtigas/RES_Docs) 
+[Wiki](https://github.com/RobertArtigas/RES_Docs/wiki) 
+[Main](https://github.com/RobertArtigas) 
+[Repositories](https://github.com/RobertArtigas?tab=repositories)
+
 
 ## Overview
 
