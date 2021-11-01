@@ -25,12 +25,12 @@ The screens below show the basic framework for political boundaries worldwide. T
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Location/C03102.png)
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Location/C03102_SPA.png)
 
-## States (ADM01)
+## States (ADM1)
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Location/S04101.png)
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Location/S04102.png)
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Location/S04102_SPA.png)
 
-## Counties (ADM01)
+## Counties (ADM2)
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Location/C03201.png)
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Location/C03202.png)
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Location/C03202_SPA.png)
