@@ -8,6 +8,7 @@ The setting up of the **Data Internationalization** should be done by individual
 
 As a process goes, the idea is to set up the basic international data for a country at a time.
 
+## Language
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/L00101.png)
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/L00102.png)
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/L00102_SPA.png)
