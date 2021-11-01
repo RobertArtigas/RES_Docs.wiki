@@ -14,45 +14,50 @@ As a process goes, the idea is to set up the basic international data for a coun
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/L00102_SPA.png)
 
 
-
+## Currency
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/C10101.png)
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/C10102.png)
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/C10102_SPA.png)
 
 
-
+## Countries
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/C03101.png)
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/C03102.png)
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/C03102_SPA.png)
 
 
-
+## Measure Class
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/M10001.png)
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/M10002.png)
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/M10002_SPA.png)
 
 
+## Measure Dimension
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/M10401.png)
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/M10402.png)
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/M10402_SPA.png)
 
 
+## Unit of Measure
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/U00401.png)
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/U00402.png)
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/U00402_SPA.png)
 
 
+## Time Zone
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/T02301.png)
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/T02302.png)
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/T02302_SPA.png)
 
 
-
+## Calendars
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/C10201.png)
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/C10202.png)
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/C10202_SPA.png)
 
 
+##
+###
 
 [Code](https://github.com/RobertArtigas/RES_Docs) 
 [Wiki](https://github.com/RobertArtigas/RES_Docs/wiki) 
