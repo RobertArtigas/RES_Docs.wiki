@@ -9,14 +9,15 @@ Worldwide servers contain all the replicated data associated with all the region
 ### First Iteration
 This is very much a part of the system that is a **WORK-IN-PROCESS**. This area needs to be generalized to be more flexible. This is just the first iteration to get some concepts worked out. 
 
+## Defaults
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Defaults/S10001.png)
 
-## English
+## Defaults - English
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Defaults/S10002_1.png)
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Defaults/S10002_2.png)
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Defaults/S10002_3.png)
 
-## Spanish
+## Defaults - Spanish
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Defaults/S10002_1_SPA.png)
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Defaults/S10002_2_SPA.png)
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/Defaults/S10002_3_SPA.png)
