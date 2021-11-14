@@ -59,6 +59,12 @@ As a process goes, the idea is to set up the basic international data for a coun
 ##
 ###
 
+Pessimist by policy, optimist by temperament - it is possible to be both. How? By never taking an unnecessary chance and by minimizing the risks, you can't avoid. This permits you to play out the game untroubled by the certainty of the outcome.<BR/>
+_Robert A. Heinlein_
+
+
+##
+
 [Code](https://github.com/RobertArtigas/RES_Docs) 
 [Wiki](https://github.com/RobertArtigas/RES_Docs/wiki) 
 [Main](https://github.com/RobertArtigas) 
