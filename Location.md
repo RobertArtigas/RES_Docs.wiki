@@ -38,6 +38,11 @@ The screens below show the basic framework for political boundaries worldwide. T
 ##
 ###
 
+A rational anarchist believes that concepts, such as "state" and "society" and "government" have no existence save as physically exemplified in the acts of self-responsible individuals. He believes that it is impossible to shift blame, share blame, distribute blame... as blame, guilt, responsibility are matters taking place inside human beings singly and nowhere else. But being rational, he knows that not all individuals hold his evaluations, so he tries to live perfectly in an imperfect world... aware that his efforts will be less than perfect yet undismayed by self-knowledge of self-failure.<BR/>
+_Robert A. Heinlein_
+
+##
+
 [Code](https://github.com/RobertArtigas/RES_Docs) 
 [Wiki](https://github.com/RobertArtigas/RES_Docs/wiki) 
 [Main](https://github.com/RobertArtigas) 
