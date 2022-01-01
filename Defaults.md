@@ -1,4 +1,4 @@
-# System and User Defaults
+## System and User Defaults
 
 Defaults for the user are set up when the user logs in. They are based on the location where they normally work. Normally this is a local server.
 
