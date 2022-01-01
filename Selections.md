@@ -1,4 +1,4 @@
-# Selections (Get some data)
+## Selections (Get some data)
 
 Selections are separated in this system into their own application (DLL) since they can be called from any location. They are also closer to the bottom of the application hierarchy for this particular reason.
 
