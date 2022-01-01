@@ -1,4 +1,4 @@
-# Data Internationalization
+## Data Internationalization
 
 RESsults is **NOT** fully **Program Internationalized**. To be fully **Program Internationalized**, the screens, error messages, reports, colors, and all text has to be translatable across different languages. That includes cultural components, such numbers, phrases, and colloquialisms.         
 
