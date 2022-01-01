@@ -1,4 +1,4 @@
-# Data (Beginning definitions)
+## Data (Beginning definitions)
 
 The Data application contains your dictionary definitions and the standard classes from Clarion and classes other Software vendors. 
 
