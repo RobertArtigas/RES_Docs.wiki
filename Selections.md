@@ -9,14 +9,14 @@ For this system, there was a slightly different choice. For each table defined i
 Some reference selection procedures return either a **GUID** or **CODE**. This makes it simple to get reference data into a table.
 
 ##
-###
-
-Do not confuse "duty" with what other people expect of you; they are utterly different. Duty is a debt you owe to yourself to fulfill obligations you have assumed voluntarily. Paying that debt can entail anything from years of patient work to instant willingness to die. Difficult it may be, but the reward is self-respect.<BR/>
-_Robert A. Heinlein_
-
-##
 
 [Code](https://github.com/RobertArtigas/RES_Docs) 
 [Wiki](https://github.com/RobertArtigas/RES_Docs/wiki) 
 [Main](https://github.com/RobertArtigas) 
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+##
+###
+
+Do not confuse "duty" with what other people expect of you; they are utterly different. Duty is a debt you owe to yourself to fulfill obligations you have assumed voluntarily. Paying that debt can entail anything from years of patient work to instant willingness to die. Difficult it may be, but the reward is self-respect.<BR/>
+_Robert A. Heinlein_
