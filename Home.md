@@ -45,14 +45,14 @@ The description and reasons for the choices will be generally explained. You mig
 * [RES](): Main Testing Strap
 
 ##
-###
-
-The two highest achievements of the human mind are the twin concepts of "loyalty" and "duty". Whenever these twin concepts fall into disrepute, get out of there fast! You may possibly save yourself, but it is too late to save that society. It is doomed.<BR/>
-_Robert A. Heinlein_
-
-##
 
 [Code](https://github.com/RobertArtigas/RES_Docs) 
 [Wiki](https://github.com/RobertArtigas/RES_Docs/wiki) 
 [Main](https://github.com/RobertArtigas) 
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+##
+###
+
+The two highest achievements of the human mind are the twin concepts of "loyalty" and "duty". Whenever these twin concepts fall into disrepute, get out of there fast! You may possibly save yourself, but it is too late to save that society. It is doomed.<BR/>
+_Robert A. Heinlein_
