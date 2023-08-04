@@ -1,8 +1,8 @@
 
 
-[Imperial units of measure](https://en.wikipedia.org/wiki/Imperial)
-[Metric units of measure](https://en.wikipedia.org/wiki/Metric_system)
-[SI units of measure](https://en.wikipedia.org/wiki/International_System_of_Units)
+* [Imperial units of measure](https://en.wikipedia.org/wiki/Imperial)
+* [Metric units of measure](https://en.wikipedia.org/wiki/Metric_system)
+* [SI units of measure](https://en.wikipedia.org/wiki/International_System_of_Units)
 
 
 ## Unit of Measure Conversions
