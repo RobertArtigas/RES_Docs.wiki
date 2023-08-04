@@ -27,6 +27,11 @@ As a process goes, the idea is to set up the basic international data for a coun
 
 
 ## Measure Class
+
+* [Imperial units of measure](https://en.wikipedia.org/wiki/Imperial_and_US_customary_measurement_systems)
+* [Metric units of measure](https://en.wikipedia.org/wiki/Metric_system)
+* [System of International units of measure](https://en.wikipedia.org/wiki/International_System_of_Units)
+
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/M10001.png)
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/M10002.png)
 ![A](https://github.com/RobertArtigas/RES_Docs/blob/master/screens/International/M10002_SPA.png)
