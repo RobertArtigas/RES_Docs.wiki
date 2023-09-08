@@ -29,6 +29,23 @@
 
 ##
 ###
+<!--
 **Hemingway** said that all thinking men are atheists. I take his meaning, but he’s not correct. All humans, thinking or not, are agnostics. Agnostic means uncertain, and in the dreamstate, there is no certainty. To claim otherwise is simple vanity.<BR/>
 _-Jedvaita: The Way the World Unfolds_
+
+##
+-->
+“So live your life that the fear of death can never enter your heart. <br/>
+ <br/>
+Trouble no one about their religion; respect others in their view, and demand that they respect yours. <br/>
+ <br/>
+Love your life, perfect your life, beautify all things in your life. <br/>
+ <br/>
+Seek to make your life long and its purpose in the service of your people. <br/>
+ <br/>
+When it comes your time to die, be not like those whose hearts are filled with the fear of death, so that when their time comes they weep and pray for a little more time to live their lives over again in a different way. <br/>
+ <br/>
+Sing your death song and die like a hero going home.“ <br/>
+ <br/>
+_Live your Life ~ Tecumseh_
 
