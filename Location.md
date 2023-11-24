@@ -1,6 +1,6 @@
 ## Location (Political Boundaries)
 
-The basic political boundaries for most countries are two administrative divisions. However, this can vary worldwide by country from no administrative divisions to up to six administrative divisions. And there are variations where the parent administrative division may or may not have a child administrative division. They are after all political boundaries subject to the choices of the political body.
+The basic political boundaries for most countries are two administrative divisions. However, this can vary worldwide by country, from no administrative divisions to up to six administrative divisions. And there are variations where the parent administrative division may or may not have a child administrative division. They are after all political boundaries subject to the choices of the political body.
 
 The screens below show the basic framework for political boundaries worldwide. The data is added occasionally (starting in 2020-10-02) for testing purposes and is somewhat sparse since it is only used for demonstration.
 
