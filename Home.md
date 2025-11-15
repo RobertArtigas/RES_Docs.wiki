@@ -56,3 +56,10 @@ The description and reasons for the choices will be generally explained. You mig
 
 The two highest achievements of the human mind are the twin concepts of "loyalty" and "duty". Whenever these twin concepts fall into disrepute, get out of there fast! You may possibly save yourself, but it is too late to save that society. It is doomed.<BR/>
 _Robert A. Heinlein_
+
+##
+###
+
+"Order and Chaos can be more effective when controlled".<BR/>
+_Roberto Artigas y Soler_
+
