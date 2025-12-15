@@ -168,6 +168,56 @@
 ##
 ###
 
+[Nothing Else Matters](https://video.search.yahoo.com/search/video?fr=mcafee&p=youtube+nothing+else+matters&type=E210US105G0#id=1&vid=ce737975f0c5a733a4d48fb490744456&action=click) - _Back Sabath_ </BR>
+ </BR>
+So close no matter how far </BR>
+Couldn't be much more from the heart </BR>
+Forever trusting who we are </BR>
+And nothing else matters </BR>
+ </BR>
+Never opened myself this way </BR>
+Life is ours, we live it our way </BR>
+All these words I don't just say </BR>
+And nothing else matters </BR>
+ </BR>
+Trust I seek and I find in you </BR>
+Every day for us something new </BR>
+Open mind for a different view </BR>
+And nothing else matters </BR>
+ </BR>
+Never cared for what they do </BR>
+Never cared for what they know </BR>
+But I know </BR>
+ </BR>
+So close no matter how far </BR>
+Couldn't be much more from the heart </BR>
+Forever trusting who we are </BR>
+And nothing else matters </BR>
 
+Never cared for what they do </BR>
+Never cared for what they know </BR>
+But I know </BR>
+ </BR>
+I never opened myself this way </BR>
+Life is ours, we live it our way </BR>
+All these words I don't just say </BR>
+And nothing else matters </BR>
+ </BR>
+Trust I seek and I find in you </BR>
+Every day for us something new </BR>
+Open mind for a different view </BR>
+And nothing else matters </BR>
+ </BR>
+Never cared for what they say </BR>
+Never cared for games they play </BR>
+Never cared for what they do </BR>
+Never cared for what they know </BR>
+And I know </BR>
+ </BR>
+So close no matter how far </BR>
+Couldn't be much more from the heart </BR>
+Forever trusting who we are </BR>
+No nothing else matters </BR>
+ </BR>
 
 ##
