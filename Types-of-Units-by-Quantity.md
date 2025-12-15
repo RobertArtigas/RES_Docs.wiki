@@ -122,7 +122,7 @@
 | Friction factor | — |
 | Efficiency | — |
 | Safety factor | — |
-| Each | — |
+| Count each | — |
 
 ---
 
