@@ -1,7 +1,5 @@
 # Types of Units by Quantity
 
-This document extends the original taxonomy by adding **typical SI and US customary units** for each quantity, organized by category.
-
 > Notes  
 > - US customary force is expressed in **lbf** (or **kip**), mass in **lbm** (or **slug** in dynamics).  
 > - Lists show **common engineering units**, not an exhaustive set.  
