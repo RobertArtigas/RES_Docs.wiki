@@ -158,7 +158,7 @@
 
 ## 13. Galactic / Astronomical
 
-Common astronomy/astrophysics units used at galactic scales (kept in the same table style).
+Common astronomy/astrophysics units used at galactic scales.
 
 | Quantity | Galactic / Astronomical Units | Notes |
 |---|---|---|
