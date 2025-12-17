@@ -6,7 +6,6 @@
 
 ---
 
-
 ## 1. Base Quantities
 
 | Quantity | SI Units (common engineering) | US Customary Units |
@@ -122,7 +121,6 @@
 | Friction factor | — |
 | Efficiency | — |
 | Safety factor | — |
-| Count each | — |
 
 ---
 
@@ -157,6 +155,29 @@
 | Population density | 1/m², 1/km² | 1/mi² |
 
 ---
+
+## 13. Galactic / Astronomical
+
+Common astronomy/astrophysics units used at galactic scales (kept in the same table style).
+
+| Quantity | Galactic / Astronomical Units | Notes |
+|---|---|---|
+| Length / distance | AU, ly, pc, kpc, Mpc | Solar-system → galactic → intergalactic scales |
+| Area | pc², kpc² | Surface areas in star formation / disks |
+| Volume | pc³ | Volumetric quantities in ISM / halos |
+| Angle | arcsec (″), mas | Observational angular resolution / astrometry |
+| Time | yr, Myr, Gyr | Stellar & galactic evolution timescales |
+| Mass | M☉, M⊕, M♃ | Solar/Earth/Jupiter mass units |
+| Velocity | km/s, fraction of c | Galaxy dynamics; relativistic contexts |
+| Energy | erg, eV, keV, MeV, GeV, TeV | cgs legacy + particle/photon energies |
+| Power / luminosity | L☉ | Solar luminosity as reference |
+| Magnetic field | G, µG | µG common for galactic magnetic fields |
+| Number density | atoms/cm³ | ISM densities commonly reported this way |
+| Surface density | M☉/pc² | Gas/star surface densities |
+| Volume density | M☉/pc³ | Mass densities in halos/cores |
+
+---
+
 
 
 ##
