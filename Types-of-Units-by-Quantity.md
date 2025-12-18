@@ -190,6 +190,13 @@ Common astronomy/astrophysics units used at galactic scales.
 ##
 ###
 
+**Fear is not real.** The only place that fear can exist is in our thoughts of the future. It is a product of our imagination, causing us to fear things that do not at present and may not ever exist. Do not misunderstand me, danger is very real, but fear is a choice. We are all telling ourselves a story and that day, mine changed. <br/>
+
+_**Cypher Rage** - After Earth- <br/>
+
+##
+###
+
 [Nothing Else Matters](https://www.youtube.com/watch?v=tAGnKpE4NCI) - _Back Sabath_ <BR/>
  </BR>
 So close no matter how far <BR/>
